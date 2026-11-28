@@ -134,20 +134,22 @@
 
   <div class="deck">
     <div class="deck-keys" role="tablist" aria-label="Bridge modules" id="modKeys">
-      <button role="tab" class="dkey" aria-selected="true" data-img="flight" aria-controls="modPanel"><b>FLIGHT DECK</b><small>SHIP + ROUTE + LOG</small><i></i></button>
-      <button role="tab" class="dkey" aria-selected="false" data-img="combat" aria-controls="modPanel"><b>COMBAT</b><small>THREAT ANALYSIS</small><i></i></button>
-      <button role="tab" class="dkey" aria-selected="false" data-img="bounty" aria-controls="modPanel"><b>BOUNTY HUNTING</b><small>RES SITES BY DANGER</small><i></i></button>
-      <button role="tab" class="dkey" aria-selected="false" data-img="trade" aria-controls="modPanel"><b>TRADE</b><small>MARKETS + GOODS</small><i></i></button>
-      <button role="tab" class="dkey" aria-selected="false" data-img="trade1" aria-controls="modPanel"><b>TRADE LOOP</b><small>MY RUN + LEDGER</small><i></i></button>
-      <button role="tab" class="dkey" aria-selected="false" data-img="nav" aria-controls="modPanel"><b>NAVIGATION</b><small>ROUTE COMPUTER</small><i></i></button>
-      <button role="tab" class="dkey" aria-selected="false" data-img="colony" aria-controls="modPanel"><b>COLONIZATION</b><small>SYSTEM DEVELOPMENT</small><i></i></button>
-      <button role="tab" class="dkey" aria-selected="false" data-img="cmdr" aria-controls="modPanel"><b>COMMANDER</b><small>RECORDS + CAREER</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="true" data-img="flight-208" aria-controls="modPanel"><b>FLIGHT DECK</b><small>SHIP + ROUTE + LOG</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="combat-208" aria-controls="modPanel"><b>COMBAT</b><small>THREAT ANALYSIS</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="bounty-208" aria-controls="modPanel"><b>BOUNTY HUNTING</b><small>RES SITES BY DANGER</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="trade-208" aria-controls="modPanel"><b>TRADE</b><small>MARKETS + GOODS</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="trade1-208" aria-controls="modPanel"><b>TRADE LOOP</b><small>MY RUN + LEDGER</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="missions-208" aria-controls="modPanel"><b>MISSIONS</b><small>SOONEST FIRST</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="nav-208" aria-controls="modPanel"><b>NAVIGATION</b><small>ROUTE COMPUTER</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="colony-208" aria-controls="modPanel"><b>COLONIZATION</b><small>SYSTEM DEVELOPMENT</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="cmdr-208" aria-controls="modPanel"><b>COMMANDER</b><small>RECORDS + CAREER</small><i></i></button>
+      <button role="tab" class="dkey" aria-selected="false" data-img="patches-208" aria-controls="modPanel"><b>PATCHES</b><small>EARN + WEAR</small><i></i></button>
     </div>
 
     <div class="deck-view" id="modPanel" role="tabpanel">
       <div class="bezel bezel-tight">
         <div class="crt crt-mod">
-          <img class="crt-img" id="modImg" src="assets/img/flight-1280.webp" srcset="assets/img/flight-640.webp 640w, assets/img/flight-1280.webp 1280w, assets/img/flight-2400.webp 2400w" sizes="(max-width: 900px) 94vw, 900px" width="1280" height="720" alt="Flight Deck screen" loading="lazy">
+          <img class="crt-img" id="modImg" src="assets/img/flight-208-1280.webp" srcset="assets/img/flight-208-640.webp 640w, assets/img/flight-208-1280.webp 1280w, assets/img/flight-208-2400.webp 2400w" sizes="(max-width: 900px) 94vw, 900px" width="1280" height="720" alt="Flight Deck screen" loading="lazy">
           <div class="scan" aria-hidden="true"></div>
           <div class="static" id="modStatic" aria-hidden="true"></div>
         </div>
@@ -161,22 +163,26 @@
 
   <!-- readout copy (used by the keys; readable without JS) -->
   <dl class="mod-copy" id="modCopy">
-    <dt data-k="flight">Flight Deck</dt>
-    <dd data-k="flight">Ship, shields, hull, fuel and power at a glance. The event log, your cargo and loadout, and the next five jumps with fuel stars marked. Dock, Launch, Clear and Jump, Refuel, Repair and Rearm are one key each.</dd>
-    <dt data-k="combat">Combat</dt>
-    <dd data-k="combat">Who you have targeted, how tough they are and what they are worth. Fighter and wing orders close at hand, without digging through panels mid-fight.</dd>
-    <dt data-k="bounty">Bounty Hunting</dt>
-    <dd data-k="bounty">Finds Resource Extraction Sites near you and sorts them by danger, so you pick the fight you came for. Plot to one with a key.</dd>
-    <dt data-k="trade">Trade</dt>
-    <dd data-k="trade">Route search from where you are, with what you can carry. Profit per ton, distance and pad size side by side.</dd>
-    <dt data-k="trade1">Trade Loop</dt>
-    <dd data-k="trade1">Set up a run and the Bridge plots each next leg as you go. A trip ledger keeps score of what you made.</dd>
-    <dt data-k="nav">Navigation</dt>
-    <dd data-k="nav">Follows the route you are flying, flags fuel stars, and keeps bookmarks one key away.</dd>
-    <dt data-k="colony">Colonization</dt>
-    <dd data-k="colony">Construction progress, what is still left to haul, and where to buy it. Built for the long haul of building a system.</dd>
-    <dt data-k="cmdr">Commander</dt>
-    <dd data-k="cmdr">Ranks, career totals, this session, and a few odd stats you did not know you were keeping.</dd>
+    <dt data-k="flight-208">Flight Deck</dt>
+    <dd data-k="flight-208">Ship, shields, hull, fuel and power at a glance. The event log, your cargo and loadout, and the next five jumps with fuel stars marked. Dock, Launch, Clear and Jump, Refuel, Repair and Rearm are one key each.</dd>
+    <dt data-k="combat-208">Combat</dt>
+    <dd data-k="combat-208">Who you have targeted, how tough they are and what they are worth. Fighter and wing orders close at hand, without digging through panels mid-fight.</dd>
+    <dt data-k="bounty-208">Bounty Hunting</dt>
+    <dd data-k="bounty-208">Finds Resource Extraction Sites near you and sorts them by danger, so you pick the fight you came for. Plot to one with a key.</dd>
+    <dt data-k="trade-208">Trade</dt>
+    <dd data-k="trade-208">Route search from where you are, with what you can carry. Profit per ton, distance and pad size side by side.</dd>
+    <dt data-k="trade1-208">Trade Loop</dt>
+    <dd data-k="trade1-208">Set up a run and the Bridge plots each next leg as you go. A trip ledger keeps score of what you made.</dd>
+    <dt data-k="missions-208">Missions</dt>
+    <dd data-k="missions-208">Every active mission, soonest first: time left, what it needs, where to go and how far, and the reward. The ship warns you before one runs out and tells you when you can hand one in.</dd>
+    <dt data-k="nav-208">Navigation</dt>
+    <dd data-k="nav-208">Follows the route you are flying, flags fuel stars, and keeps bookmarks one key away.</dd>
+    <dt data-k="colony-208">Colonization</dt>
+    <dd data-k="colony-208">Construction progress, what is still left to haul, and where to buy it. Built for the long haul of building a system.</dd>
+    <dt data-k="cmdr-208">Commander</dt>
+    <dd data-k="cmdr-208">Ranks, career totals, this session, and a few odd stats you did not know you were keeping.</dd>
+    <dt data-k="patches-208">Patches</dt>
+    <dd data-k="patches-208">28 achievement patches earned by flying with the Bridge, two of them secret. Pick one and wear it on the header.</dd>
   </dl>
 </section>
 
