@@ -25,7 +25,7 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elite AI Bridge // A command deck for Elite Dangerous</title>
-<meta name="description" content="Elite AI Bridge turns a second screen into a retro command deck for Elite Dangerous: live ship data, one-click flight routines, combat, trade, navigation and colonization tools, an in-game overlay, a ship voice and an optional AI co-pilot.">
+<meta name="description" content="Elite AI Bridge turns a second screen, or a tablet or phone on your home Wi-Fi, into a retro command deck for Elite Dangerous: live ship data, one-click flight routines, combat, trade, navigation and colonization tools, an in-game overlay, a ship voice and an optional AI co-pilot.">
 <meta name="theme-color" content="#0b0f0a">
 <link rel="canonical" href="https://eliteaibridge.com/">
 <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -33,7 +33,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Elite AI Bridge 2.0">
-<meta property="og:description" content="A retro command deck for Elite Dangerous. Live ship data, one-click routines, an in-game overlay, a ship voice and an optional AI co-pilot.">
+<meta property="og:description" content="A retro command deck for Elite Dangerous, now on any screen: your tablet or phone too. Live ship data, one-click routines, an in-game overlay, a ship voice and an optional AI co-pilot.">
 <meta property="og:url" content="https://eliteaibridge.com/">
 <meta property="og:image" content="https://eliteaibridge.com/assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -48,7 +48,7 @@
 <header class="plate top" id="top">
   <a class="brand" href="#top" aria-label="Elite AI Bridge home">
     <img src="assets/img/icon-64.png" width="40" height="40" alt="">
-    <span class="brand-text"><b>ELITE AI BRIDGE</b><small id="unitTag">CORE DYNAMICS DEV // UNIT 2.0.9</small></span>
+    <span class="brand-text"><b>ELITE AI BRIDGE</b><small id="unitTag">CORE DYNAMICS DEV // UNIT 2.1.0</small></span>
   </a>
   <div class="leds" aria-hidden="true">
     <span class="led" data-led="0"><i></i>LINK</span>
@@ -57,6 +57,7 @@
     <span class="led" data-led="3"><i></i>AI</span>
   </div>
   <nav class="topnav" aria-label="Sections">
+    <a href="#anyscreen" class="nav-new">Any Screen<i>NEW</i></a>
     <a href="#modules">Modules</a>
     <a href="#different">Why it's different</a>
     <a href="#overlay">Overlay</a>
@@ -70,6 +71,14 @@
 
 <main id="main">
 
+<!-- ============ 2.1 ANNOUNCEMENT ============ -->
+<a class="newbar" href="#anyscreen" data-track="anyscreen_click" data-loc="newbar">
+  <span class="log-live"><i></i>NEW IN 2.1</span>
+  <b>ANY SCREEN</b>
+  <em>Your Bridge on a tablet, a phone or a second PC</em>
+  <span class="newbar-go">SEE IT &#9656;</span>
+</a>
+
 <!-- ============ HERO ============ -->
 <section class="hero" aria-labelledby="hero-h">
   <div class="hero-copy">
@@ -82,8 +91,8 @@
     </div>
     <a class="latest" href="#log" data-track="release_notes_click" data-loc="hero_latest">
       <span class="log-live"><i></i>LATEST</span>
-      <b class="js-ver">2.0.9</b><span class="latest-date" id="latestDate">6 DEC 2026</span>
-      <em id="latestLine">Patches, Missions, Fixes</em>
+      <b class="js-ver">2.1.0</b><span class="latest-date" id="latestDate">12 DEC 2026</span>
+      <em id="latestLine">Any Screen, Colony hauling, Law and Disorder</em>
       <span class="latest-go">WHAT'S NEW &#9656;</span>
     </a>
   </div>
@@ -104,8 +113,83 @@
   </div>
 
   <ul class="ticker" aria-label="Highlights">
-    <li>LIVE SHIP DATA</li><li>ONE-CLICK ROUTINES</li><li>BOUNTY HUNTING</li><li>TRADE LOOPS</li><li>MISSIONS</li><li>COLONY HAULING</li><li>PATCHES TO EARN</li><li>IN-GAME OVERLAY</li><li>HOLIDAY DECKS</li><li>SHIP VOICE</li><li>AI CO-PILOT (OPTIONAL)</li>
+    <li class="hot">ANY SCREEN</li><li>LIVE SHIP DATA</li><li>ONE-CLICK ROUTINES</li><li>BOUNTY HUNTING</li><li>TRADE LOOPS</li><li>MISSIONS</li><li>COLONY HAULING</li><li>PATCHES TO EARN</li><li>IN-GAME OVERLAY</li><li>HOLIDAY DECKS</li><li>SHIP VOICE</li><li>AI CO-PILOT (OPTIONAL)</li>
   </ul>
+</section>
+
+<!-- ============ ANY SCREEN (2.1) ============ -->
+<section class="any" id="anyscreen" aria-labelledby="any-h">
+  <div class="any-glow" aria-hidden="true"></div>
+  <div class="any-in">
+    <header class="sec-head any-head">
+      <p class="tag">NEW IN 2.1 // ANY SCREEN</p>
+      <h2 id="any-h">Your Bridge, on any screen.</h2>
+      <p>A tablet, a phone, a laptop or a second PC on your home Wi-Fi becomes a second command deck. Live ship data and keys that really fly the ship, right in its web browser. Nothing to install.</p>
+    </header>
+
+    <div class="any-stage">
+      <svg class="any-link" viewBox="0 0 1240 560" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M330 120 C 520 20, 700 40, 820 150" />
+        <path d="M1000 170 C 1060 90, 1110 80, 1150 110" />
+      </svg>
+      <figure class="dev dev-lap">
+        <div class="dev-scr"><img src="assets/img/any-laptop-800.webp" srcset="assets/img/any-laptop-800.webp 800w, assets/img/any-laptop-1600.webp 1600w" sizes="(max-width: 900px) 64vw, 640px" width="1600" height="1000" alt="The Any Screen command deck on a laptop in the FULL DECK layout: ship, route and threat screens with flight, station and combat keys." loading="lazy"></div>
+        <div class="dev-base" aria-hidden="true"></div>
+        <figcaption>FULL DECK <span>// LAPTOP</span></figcaption>
+      </figure>
+      <figure class="dev dev-tab">
+        <div class="dev-scr"><img src="assets/img/any-tablet-600.webp" srcset="assets/img/any-tablet-600.webp 600w, assets/img/any-tablet-1200.webp 1200w" sizes="(max-width: 900px) 94vw, 560px" width="1200" height="834" alt="The Any Screen command deck on a tablet in the COMMAND layout: ship status, next jump, event log and the action keys with CANCEL." loading="lazy"></div>
+        <figcaption>COMMAND <span>// TABLET</span></figcaption>
+      </figure>
+      <figure class="dev dev-ph">
+        <div class="dev-scr"><img src="assets/img/any-phone-260.webp" srcset="assets/img/any-phone-260.webp 260w, assets/img/any-phone-520.webp 520w" sizes="(max-width: 900px) 30vw, 180px" width="520" height="1125" alt="The Any Screen command deck on a phone in the SIMPLE layout: ship status, then Dock, Launch, Clear and Jump, Boost and Cancel." loading="lazy"></div>
+        <figcaption>SIMPLE <span>// PHONE</span></figcaption>
+      </figure>
+      <p class="any-badge"><i></i>HOME NETWORK ONLY // NOTHING GOES ONLINE</p>
+    </div>
+
+    <ol class="any-steps">
+      <li>
+        <b class="any-n">1</b>
+        <h3>Turn it on</h3>
+        <p>On the PC: <strong>Setup &gt; Any Screen &gt; ON</strong>. The Bridge shows an address, a 6-digit code and a QR code.</p>
+        <img src="assets/img/any-setup-640.webp" srcset="assets/img/any-setup-640.webp 640w, assets/img/any-setup-1280.webp 1280w" sizes="(max-width: 900px) 94vw, 380px" width="1280" height="471" alt="The Bridge's Setup, Any Screen page: ON, the address and pairing code, a QR code, and one paired tablet." loading="lazy">
+      </li>
+      <li>
+        <b class="any-n">2</b>
+        <h3>Pair it</h3>
+        <p>On the tablet or phone, open that address in the browser and type the code. Or just scan the QR code. Same Wi-Fi as the PC, nothing to install.</p>
+        <p class="fine">The first time, Windows asks if the Bridge can use the network. Tick Private networks and allow it.</p>
+      </li>
+      <li>
+        <b class="any-n">3</b>
+        <h3>Press a key</h3>
+        <p>Dock, launch, clear and jump, plot a route, combat keys. The Bridge on your PC does the rest, and <strong>CANCEL</strong> is always there.</p>
+      </li>
+    </ol>
+
+    <div class="any-more">
+      <div class="bezel bezel-tight any-vid">
+        <video class="video-embed" controls preload="none" playsinline poster="assets/img/any-poster.jpg">
+          <source src="assets/video/any-screen-2.1.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="any-list">
+        <p class="log-past-h">WHAT YOU GET</p>
+        <ul class="ticks">
+          <li>Five layouts, from SIMPLE for phones to FULL DECK for big screens, each in landscape and portrait.</li>
+          <li>EDIT LAYOUT builds your own. Each device remembers its own layout.</li>
+          <li>Screen effects full, low or off, for older tablets.</li>
+          <li>Off until you turn it on, and it stays on your home network.</li>
+          <li>Only flight, navigation and combat keys. Never settings, keys or files.</li>
+          <li>Forget any device whenever you like.</li>
+        </ul>
+        <div class="any-keys">
+          <a class="key key-cream" href="#download" data-track="download_section_click" data-loc="anyscreen"><b>GET 2.1</b><small>FREE // WINDOWS 10 / 11</small></a>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ============ VIDEO ============ -->
@@ -308,7 +392,6 @@
     <div class="dkkey"><b>EXOBIOLOGY</b><small>SAMPLES + PAYOUTS</small><i></i></div>
     <div class="dkkey"><b>EXPLORATION</b><small>SCANS + CARTOGRAPHICS</small><i></i></div>
     <div class="dkkey"><b>ON FOOT</b><small>SUIT + SETTLEMENTS</small><i></i></div>
-    <div class="dkkey wide"><b>BRIDGE ON ANY DEVICE</b><small>OPEN IT ON A TABLET OR PHONE ON YOUR HOME NETWORK</small><i></i></div>
   </div>
 </section>
 
@@ -323,6 +406,8 @@
     <details><summary>Windows says it "protected your PC". Is that normal?</summary><p>Yes. The installer is new and not code-signed yet, so SmartScreen warns about it. Click More info, then Run anyway. Only download it from the official release page linked here.</p></details>
     <details><summary>How long does install take?</summary><p>About 3 to 10 minutes. It downloads and sets up a private Python runtime and the local voice. A checklist shows each step as it goes.</p></details>
     <details><summary>Do I need AI or an OpenAI account?</summary><p>No. The decks, routines, overlay and ship voice all work without it. The AI co-pilot is an add-on that uses your own OpenAI API key, and OpenAI bills that usage to you.</p></details>
+    <details><summary>Can I use it on a tablet or phone?</summary><p>Yes, from 2.1. Turn on Setup &gt; Any Screen in the Bridge, then open the address it shows in the tablet's or phone's web browser and type the code, or scan the QR code. It works with anything that has a web browser on the same home Wi-Fi as your PC. The Bridge itself still runs on your Windows PC.</p></details>
+    <details><summary>Does Any Screen put anything online?</summary><p>No. It stays on your home network, and it is off until you turn it on. A device needs the 6-digit code to pair, the code changes every few minutes, and too many wrong tries lock a device out. Forget any device whenever you like.</p></details>
     <details><summary>Does it change the game?</summary><p>No. It reads the journal files Elite writes for companion apps, and it presses the keys you bound in Elite's controls. Nothing is injected into the game.</p></details>
     <details><summary>Why doesn't the overlay show in fullscreen?</summary><p>Exclusive fullscreen draws over everything. Set Elite to borderless or windowed and the overlay sits on top.</p></details>
     <details><summary>Where's the source?</summary><p>The full readable source is on GitHub. You can see exactly what it does, and build the installer yourself.</p></details>
@@ -339,21 +424,21 @@
   </header>
   <div class="log-grid">
     <article class="log-latest readout" aria-labelledby="logVer">
-      <p class="log-meta"><span class="log-live"><i></i>LATEST</span><span id="logDate">6 DEC 2026</span></p>
-      <h3 class="ro-title" id="logVer">ELITE AI BRIDGE 2.0.9</h3>
+      <p class="log-meta"><span class="log-live"><i></i>LATEST</span><span id="logDate">12 DEC 2026</span></p>
+      <h3 class="ro-title" id="logVer">ELITE AI BRIDGE 2.1.0</h3>
       <ul class="log-items" id="logItems">
-        <li><b>Dock + Launch</b> they back out of maps, panels and station services first, and wait longer for slow games.</li>
-        <li><b>Boost key</b> in space the Flight Deck has one wide BOOST key. In supercruise it's Supercruise Overcharge.</li>
-        <li><b>Clock fix</b> after-dock refuel, repair and rearm keep working when your PC clock is a bit off.</li>
+        <li><b>Any Screen</b> your Bridge on a tablet, a phone or a second PC on your home Wi-Fi. Pair once, then fly with real keys in the browser.</li>
+        <li><b>Colony hauling</b> where you buy and which body it's on, a warning when the last load is smaller than your hold, and loads, trips and pace by voice.</li>
+        <li><b>Law and Disorder ready</b> Stop and Search callouts, a stolen goods warning, and a fix for route plots freezing the deck keys.</li>
       </ul>
-      <a class="key key-grey key-sm log-key" id="logLink" href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.0.9" rel="noopener" data-track="release_notes_click" data-loc="ship_log">FULL NOTES</a>
+      <a class="key key-grey key-sm log-key" id="logLink" href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.1.0" rel="noopener" data-track="release_notes_click" data-loc="ship_log">FULL NOTES</a>
     </article>
     <div class="log-past">
       <p class="log-past-h">EARLIER RELEASES</p>
       <ol class="log-list" id="logList">
+        <li><a href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.0.9" rel="noopener" data-track="release_notes_click" data-loc="ship_log_past"><b>2.0.9</b><span>6 DEC 2026</span><em>Dock + Launch, Boost key, clock fix</em></a></li>
         <li><a href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.0.8" rel="noopener" data-track="release_notes_click" data-loc="ship_log_past"><b>2.0.8</b><span>28 NOV 2026</span><em>Patches, Missions, fixes</em></a></li>
         <li><a href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.0.7" rel="noopener" data-track="release_notes_click" data-loc="ship_log_past"><b>2.0.7</b><span>15 NOV 2026</span><em>Setup fix, bigger earnings, email us</em></a></li>
-        <li><a href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.0.6" rel="noopener" data-track="release_notes_click" data-loc="ship_log_past"><b>2.0.6</b><span>6 NOV 2026</span><em>Trade filters, holidays, ten screen colours</em></a></li>
       </ol>
       <a class="log-all" href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases" rel="noopener" data-track="release_notes_click" data-loc="ship_log_all">All releases on GitHub</a>
     </div>
@@ -427,7 +512,7 @@
     <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
     <p class="tag">READY FOR LAUNCH</p>
     <h2 id="dl-h">Elite AI Bridge</h2>
-    <p class="dl-sub">Free to use. Windows 10 / 11, 64-bit. Latest: <span class="js-ver">2.0.9</span></p>
+    <p class="dl-sub">Free to use. Windows 10 / 11, 64-bit. Latest: <span class="js-ver">2.1.0</span></p>
     <div class="hazard">
       <a class="key key-cream key-xl" href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/latest" rel="noopener" data-track="download_installer_click" data-loc="download_plate"><b>DOWNLOAD INSTALLER</b><small>LATEST RELEASE ON GITHUB</small></a>
     </div>
