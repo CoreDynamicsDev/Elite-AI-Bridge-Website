@@ -442,3 +442,7 @@ p{margin:0 0 1em}
   .newbar{margin:10px 12px 0}
 }
 @media (prefers-reduced-motion:reduce){.dev-tab,.dev-ph,.any-link path{animation:none}}
+
+/* Any Screen: "not game streaming" note under the headline (2026-12-13) */
+.any-note{margin-top:.9rem;padding:.7rem 1rem;border-left:3px solid var(--amber,#ffb84d);background:rgba(255,184,77,.07);max-width:62ch}
+.any-note strong{color:var(--amber,#ffb84d);letter-spacing:.04em}
