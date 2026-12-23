@@ -559,7 +559,7 @@
 </footer>
 
 <script>
-/* supporters wall: every 7 s one of the five plates fades to the next supporter in line.
+/* supporters wall: every 3 s one of the five plates fades to the next supporter in line.
    Stops while the pointer is over the wall, while the wall is off screen, and for reduced motion. */
 (function () {
   var plates = [].slice.call(document.querySelectorAll(".wall-list li.rot"));
@@ -597,7 +597,7 @@
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; }).observe(board);
   }
-  timer = setInterval(step, 7000);
+  timer = setInterval(step, 3000);
 })();
 </script>
 <script src="js/site.js" defer></script>
