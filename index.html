@@ -32,10 +32,10 @@
 <link rel="icon" href="assets/img/icon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Elite AI Bridge">
+<meta property="og:title" content="Elite AI Bridge 2.0">
 <meta property="og:description" content="A retro command deck for Elite Dangerous, now on any screen: your tablet or phone too. Live ship data, one-click routines, an in-game overlay, a ship voice and an optional AI co-pilot.">
 <meta property="og:url" content="https://eliteaibridge.com/">
-<meta property="og:image" content="https://eliteaibridge.com/assets/img/og-any-screen.jpg">
+<meta property="og:image" content="https://eliteaibridge.com/assets/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/VT323-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Oswald.woff2" as="font" type="font/woff2" crossorigin>
@@ -54,7 +54,7 @@
 <header class="plate top" id="top">
   <a class="brand" href="#top" aria-label="Elite AI Bridge home">
     <img src="assets/img/icon-64.png" width="40" height="40" alt="">
-    <span class="brand-text"><b>ELITE AI BRIDGE</b><small id="unitTag">CORE DYNAMICS DEV // UNIT 2.1.2</small></span>
+    <span class="brand-text"><b>ELITE AI BRIDGE</b><small id="unitTag">CORE DYNAMICS DEV // UNIT 2.1.3</small></span>
   </a>
   <div class="leds" aria-hidden="true">
     <span class="led" data-led="0"><i></i>LINK</span>
@@ -97,8 +97,8 @@
     </div>
     <a class="latest" href="#log" data-track="release_notes_click" data-loc="hero_latest">
       <span class="log-live"><i></i>LATEST</span>
-      <b class="js-ver">2.1.2</b><span class="latest-date" id="latestDate">22 DEC 2026</span>
-      <em id="latestLine">Bigger, easier to read text, Colony NEXT STEP and DELIVER, Ten new ship voices, AUTO HONK and vests</em>
+      <b class="js-ver">2.1.3</b><span class="latest-date" id="latestDate">23 DEC 2026</span>
+      <em id="latestLine">Last update of 2026: three fixes, then see you in 2027</em>
       <span class="latest-go">WHAT'S NEW &#9656;</span>
     </a>
   </div>
@@ -432,21 +432,21 @@
   </header>
   <div class="log-grid">
     <article class="log-latest readout" aria-labelledby="logVer">
-      <p class="log-meta"><span class="log-live"><i></i>LATEST</span><span id="logDate">22 DEC 2026</span></p>
-      <h3 class="ro-title" id="logVer">ELITE AI BRIDGE 2.1.2</h3>
+      <p class="log-meta"><span class="log-live"><i></i>LATEST</span><span id="logDate">23 DEC 2026</span></p>
+      <h3 class="ro-title" id="logVer">ELITE AI BRIDGE 2.1.3</h3>
       <ul class="log-items" id="logItems">
-        <li><b>Backup market data</b> the two free market services the Bridge used, Ardent and EDData, went down on December 20. When they don't answer, every market search now asks Spansh instead.</li>
-        <li><b>A last resort on your own PC</b> if every online service is down, the Bridge answers from the markets it has heard on the live EDDN feed while running.</li>
-        <li><b>2027 supporter badges and bigger Trade text</b> anyone who supports the Bridge in 2027 gets the 2027 badge on top of their lifetime tier.</li>
+        <li><b>Push to talk on a key you picked</b> if you changed the push to talk key, holding it gave a beep and nothing else. It now waits for the key you actually set.</li>
+        <li><b>No more Colony page freezes</b> the journal check for construction sites no longer holds the Colony page up for 3 to 6 seconds.</li>
+        <li><b>Clear + Jump with a fresh route</b> in supercruise, or with a route you just plotted, Clear + Jump now jumps instead of going to supercruise.</li>
       </ul>
-      <a class="key key-grey key-sm log-key" id="logLink" href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.1.2" rel="noopener" data-track="release_notes_click" data-loc="ship_log">FULL NOTES</a>
+      <a class="key key-grey key-sm log-key" id="logLink" href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.1.3" rel="noopener" data-track="release_notes_click" data-loc="ship_log">FULL NOTES</a>
     </article>
     <div class="log-past">
       <p class="log-past-h">EARLIER RELEASES</p>
       <ol class="log-list" id="logList">
+        <li><a href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.1.2" rel="noopener" data-track="release_notes_click" data-loc="ship_log_past"><b>2.1.2</b><span>22 DEC 2026</span><em>Backup market data, smaller cache, 2027 badges</em></a></li>
         <li><a href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.1.1" rel="noopener" data-track="release_notes_click" data-loc="ship_log_past"><b>2.1.1</b><span>20 DEC 2026</span><em>Bigger text, Colony NEXT STEP, new voices</em></a></li>
         <li><a href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.1.0" rel="noopener" data-track="release_notes_click" data-loc="ship_log_past"><b>2.1.0</b><span>12 DEC 2026</span><em>Any Screen, Colony hauling, Law and Disorder</em></a></li>
-        <li><a href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/tag/v2.0.9" rel="noopener" data-track="release_notes_click" data-loc="ship_log_past"><b>2.0.9</b><span>6 DEC 2026</span><em>Dock + Launch, Boost key, clock fix</em></a></li>
       </ol>
       <a class="log-all" href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases" rel="noopener" data-track="release_notes_click" data-loc="ship_log_all">All releases on GitHub</a>
     </div>
@@ -534,7 +534,7 @@
     <span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span>
     <p class="tag">READY FOR LAUNCH</p>
     <h2 id="dl-h">Elite AI Bridge</h2>
-    <p class="dl-sub">Free to use. Windows 10 / 11, 64-bit. Latest: <span class="js-ver">2.1.2</span></p>
+    <p class="dl-sub">Free to use. Windows 10 / 11, 64-bit. Latest: <span class="js-ver">2.1.3</span></p>
     <div class="hazard">
       <a class="key key-cream key-xl" href="https://github.com/CoreDynamicsDev/Elite-AI-Bridge-Download/releases/latest" rel="noopener" data-track="download_installer_click" data-loc="download_plate"><b>DOWNLOAD INSTALLER</b><small>LATEST RELEASE ON GITHUB</small></a>
     </div>
