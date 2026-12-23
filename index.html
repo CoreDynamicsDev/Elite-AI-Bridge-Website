@@ -40,6 +40,12 @@
 <link rel="preload" href="assets/fonts/VT323-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/Oswald.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<style>
+/* supporters wall: five plates take turns showing every supporter */
+.wall-list li.rot b{display:block;line-height:24px;white-space:nowrap;overflow:hidden;transition:opacity .6s ease}
+.wall-list li.rot.fade b{opacity:0}
+@media (prefers-reduced-motion:reduce){.wall-list li.rot b{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -491,13 +497,24 @@
         <li><b>KEB</b></li>
         <li><b>EarthWitness</b></li>
         <li><b>Jos&eacute; Oliveto</b></li>
-        <li><b>Daniel Wright</b></li>
-        <li><b>pappy709</b></li>
-        <li><b>TheKnight980</b></li>
-        <li><b>Freelancerjw</b></li>
-        <li><b>Christian Cheatham</b></li>
+        <li class="rot"><b>Daniel Wright</b></li>
+        <li class="rot"><b>pappy709</b></li>
+        <li class="rot"><b>TheKnight980</b></li>
+        <li class="rot"><b>Freelancerjw</b></li>
+        <li class="rot"><b>Christian Cheatham</b></li>
         <li class="open"><b>OPEN SLOT</b></li>
         <li class="open"><b>OPEN SLOT</b></li>
+      </ul>
+      <!-- Every supporter below the top three, newest first. Add a new name at the top of this list and as the last .rot plate above (drop the first .rot plate). -->
+      <ul class="wall-pool" hidden aria-label="All supporters">
+        <li>Christian Cheatham</li>
+        <li>Freelancerjw</li>
+        <li>TheKnight980</li>
+        <li>pappy709</li>
+        <li>Daniel Wright</li>
+        <li>CMDR Kelsor</li>
+        <li>Easy Day Gamer</li>
+        <li>Bazza1997</li>
       </ul>
       <p class="wall-how">HOW TO SUPPORT</p>
       <ol class="wall-steps">
@@ -541,6 +558,48 @@
   <p class="legal">&copy; 2026 Core Dynamics Dev <span aria-hidden="true">//</span> <a href="privacy.html">Privacy</a> <span aria-hidden="true">//</span> <button type="button" class="linkbtn" data-consent-open>Cookie settings</button></p>
 </footer>
 
+<script>
+/* supporters wall: every 7 s one of the five plates fades to the next supporter in line.
+   Stops while the pointer is over the wall, while the wall is off screen, and for reduced motion. */
+(function () {
+  var plates = [].slice.call(document.querySelectorAll(".wall-list li.rot"));
+  var pool = [].slice.call(document.querySelectorAll(".wall-pool li")).map(function (li) { return li.textContent.trim(); });
+  if (plates.length < 1) return;
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // one line per name: shrink a long name to fit its plate so the wall never changes height
+  function fit(b) {
+    b.style.fontSize = "";
+    var px = parseFloat(getComputedStyle(b).fontSize);
+    while (b.scrollWidth > b.clientWidth && px > 14) { px -= 1; b.style.fontSize = px + "px"; }
+  }
+  plates.forEach(function (li) { fit(li.querySelector("b")); });
+  window.addEventListener("resize", function () { plates.forEach(function (li) { fit(li.querySelector("b")); }); });
+  if (still || pool.length <= plates.length) return;
+  var shown = plates.map(function (li) { return li.textContent.trim(); });
+  var queue = pool.filter(function (n) { return shown.indexOf(n) < 0; });
+  var slot = 0, hover = false, onScreen = true, timer = null;
+  var board = plates[0].closest(".wall-board") || plates[0].parentNode;
+  function step() {
+    if (hover || !onScreen || document.hidden || !queue.length) return;
+    var li = plates[slot], b = li.querySelector("b");
+    li.classList.add("fade");
+    setTimeout(function () {
+      var next = queue.shift();
+      queue.push(b.textContent.trim());
+      b.textContent = next;
+      fit(b);
+      li.classList.remove("fade");
+    }, 650);
+    slot = (slot + 1) % plates.length;
+  }
+  board.addEventListener("mouseenter", function () { hover = true; });
+  board.addEventListener("mouseleave", function () { hover = false; });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; }).observe(board);
+  }
+  timer = setInterval(step, 7000);
+})();
+</script>
 <script src="js/site.js" defer></script>
 <script src="js/updates.js" defer></script>
 <script src="js/analytics.js" defer></script>
